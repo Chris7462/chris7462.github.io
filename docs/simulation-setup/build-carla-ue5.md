@@ -157,7 +157,7 @@ configure log for ROS2-related messages after reconfiguring.
 cmake --build Build/Release --target carla-python-api-install
 ```
 
-### 2.5 Launch the Editor
+### 2.5 Launch the Editor (Optional)
 
 ```sh
 cmake --build Build/Release --target launch
