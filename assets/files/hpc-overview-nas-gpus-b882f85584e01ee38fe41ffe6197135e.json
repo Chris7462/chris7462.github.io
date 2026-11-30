@@ -644,11 +644,11 @@
       "type": "timeseries",
       "targets": [
         {
-          "expr": "rate(node_network_receive_bytes_total{device!~\"lo|docker.*|br.*|veth.*\",instance=\"exxact:9100\"}[5m])",
+          "expr": "rate(node_network_receive_bytes_total{device!~\"lo|docker.*|br.*|veth.*|tailscale.*\",instance=\"exxact:9100\"}[5m])",
           "legendFormat": "{{ device }} RX"
         },
         {
-          "expr": "-rate(node_network_transmit_bytes_total{device!~\"lo|docker.*|br.*|veth.*\",instance=\"exxact:9100\"}[5m])",
+          "expr": "-rate(node_network_transmit_bytes_total{device!~\"lo|docker.*|br.*|veth.*|tailscale.*\",instance=\"exxact:9100\"}[5m])",
           "legendFormat": "{{ device }} TX"
         }
       ]
